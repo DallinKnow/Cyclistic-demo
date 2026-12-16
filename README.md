@@ -7,9 +7,12 @@ A main page and showcase of all my data projects
 
 ### Data Projects
 1. [🚲 Cyclistic Project](#-cyclistic)
-2. [❤️🏃‍♀️ Bellabeat Project ( Coming Soon )](#bellabeat)
 
 <br>
+
+---
+
+
 
 ---
 
@@ -61,38 +64,3 @@ Average Count Comparisson
 <img width="1918" height="1089" alt="image" src="https://github.com/user-attachments/assets/86f732b0-26bc-4f2c-ab74-d1ff4b57bf11" />
 
 ---
-
-<a name="bellabeat">
-  
-## ❤️🏋️‍♀️ Bellabeat
-
-Coming soon.
-A project focused on increasing usage of bellabeat fitness tech by studying fitbit tech and how people use it.
-<br>
-
-* [📽️ Slide Deck ( Presentation )]()
-* [📓 Python Jupiter Notbook ( End to End )](https://github.com/DallinKnow/Data-Projects/blob/main/bellabeat/bellabeat_notebook.ipynb)
-
-<br>
-
-## Data Source
-
-Download the FitBit Fitness Tracker dataset from Kaggle:
-https://www.kaggle.com/datasets/arashnic/fitbit
-
-Place the unzipped files in a /data folder in the project root.
-
-<br>
-
-### Visuals:
-<br>
-
-### Python 🐍
-
-Empty
-
-
-### Power BI 📊
-
-Empty
-
